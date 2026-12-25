@@ -1,0 +1,33 @@
+id	claim	kind	source	match	how
+time	10 minutes	estimate	-	-	fresh install 10 s and Step 2 run 60 s on the board, 25 Dec 2026; the rest is the download and reading
+teachlen	5 second	derived	-	-	samples/teach.mp4: 120 frames at 24 a second (ffprobe)
+size	88 MB	derived	-	-	87,753,024 bytes, results/export/dinov2_vits14_448x448_float.json
+start	1.6 seconds	derived	-	-	first look with ghost true in results/gap/ai/log.json: frame 39 / 24
+len	10 seconds	derived	-	-	two clips of 5 s
+stay	7 seconds	derived	-	-	last missing look: frame 174 / 24 = 7.25 s, results/gap/ai/log.json
+off	7.4 seconds	derived	-	-	first look that is not "missing": frame 177 / 24 = 7.375 s, results/gap/ai/log.json
+skip	40 of 40	derived	-	-	count of place = missing in ai_b.mp4, results/gap/ai/log.json
+done	11 of 11	derived	-	-	count of place = done from frame 207 to the end, results/gap/ai/log.json
+land	4 pixels	measured	results/gap/ai/truth.json	4.0	scripts/gap_truth.py results/gap/ai
+wide	1280 pixels	config	scripts/gap_truth.py	w=1280	width of the clips
+ms	138 ms	measured	results/gap/ai/log.json	138.3	mean of 80 looks, htp_performance_mode 1, governor schedutil
+persec	7 times	derived	-	-	1000 / 138.3
+every	8 times	derived	-	-	24 frames a second, every 3rd frame (scripts/gap_run.py --every)
+people	5 people	derived	-	-	persons 4 to 8 of the eight, results/gate2/npu-test.json (tuned on 1 to 3)
+found	99.2 %	measured	results/gate2/npu-test-pooled.json	0.9916	scripts/gate2, persons 4 to 8, NPU features
+cant	0.9 %	measured	results/gate2/npu-test-pooled.json	0.0086	same run
+fruit	83 %	measured	results/second-set/juice-as-shot.json	0.8338	label of another juice accepted
+pins	47 %	measured	results/second-set/pins.json	0.469	false alarms on good compartments
+bottles	100 pixels	external	https://www.mvtec.com/company/research/datasets/mvtec-loco	-	offset between good pictures, seen while lining them up, 24 Dec 2026
+asshot	6 %	measured	results/second-set/juice-as-shot.json	0.062	bottom label, false alarms
+aligned	1 %	measured	results/second-set/juice-aligned.json	0.0058	bottom label 0.59 %, top label 0 %
+plainland	7.9 pixels	measured	results/gap/plain/truth.json	7.9	scripts/gap_truth.py results/gap/plain, exact truth from the render
+covered	7 of 7	derived	-	-	results/gate2/npu-test.json, front cover: verdicts of 'front cover, no piston' = done 7
+rods	92 %	measured	results/gate2/npu-test.json	0.922	tie rods, found
+rodsfalse	6 %	measured	results/gate2/npu-test.json	0.060	tie rods, false alarms
+lowfirst	53 percent	measured	results/gate2/first-try-all-people.json	0.533	top nut, found
+highfirst	97 percent	measured	results/gate2/first-try-all-people.json	0.972	tie-rod nuts, found
+hundred	100 percent	derived	-	-	rear cover, tube, piston and front cover found 1.0, results/gate2/npu-test.json
+cpulook	0.7 s	derived	-	-	698.5 ms mean of 80 looks, results/gap/readme-steps/step1-board-cpu.json
+npulook	0.14 s	derived	-	-	138.3 ms mean of 80 looks, results/gap/ai/log.json
+cpugap	0.009	derived	-	-	largest score difference, step1-board-cpu.json against results/gap/ai/log.json

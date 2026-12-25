@@ -1,0 +1,74 @@
+{
+ "mode": "aligned",
+ "pictures": {
+  "good": 94,
+  "missing_top_label": 24,
+  "swapped_labels": 12,
+  "missing_bottom_label": 24,
+  "wrong_juice_type": 22
+ },
+ "top label": {
+  "references": 96,
+  "references_without_area": 0,
+  "missing_checks": 672,
+  "found": 1.0,
+  "missed": 0.0,
+  "fitted_checks": 3392,
+  "false_alarm": 0.0,
+  "cannot_tell": 0.0,
+  "right_place": 1.0,
+  "wrong_accepted": {
+   "swapped labels": 0.0,
+   "label of another juice": 1.0
+  },
+  "verdicts": {
+   "fitted": {
+    "done": 3392
+   },
+   "missing": {
+    "missing": 672
+   },
+   "swapped labels": {
+    "cannot tell": 384
+   },
+   "label of another juice": {
+    "done": 704
+   }
+  },
+  "worst_reference_not_accepted": 1.0
+ },
+ "bottom label": {
+  "references": 96,
+  "references_without_area": 0,
+  "missing_checks": 672,
+  "found": 0.9970238095238095,
+  "missed": 0.001488095238095238,
+  "fitted_checks": 4096,
+  "false_alarm": 0.005859375,
+  "cannot_tell": 0.022231543624161073,
+  "right_place": 0.9925373134328358,
+  "wrong_accepted": {
+   "swapped labels": 0.6328125
+  },
+  "verdicts": {
+   "fitted": {
+    "done": 3967,
+    "cannot tell": 105,
+    "missing": 20,
+    "wrong": 4
+   },
+   "missing": {
+    "missing": 666,
+    "wrong": 4,
+    "cannot tell": 1,
+    "done": 1
+   },
+   "swapped labels": {
+    "done": 243,
+    "cannot tell": 141
+   },
+   "label of another juice": {}
+  },
+  "worst_reference_not_accepted": 0.8571428571428571
+ }
+}

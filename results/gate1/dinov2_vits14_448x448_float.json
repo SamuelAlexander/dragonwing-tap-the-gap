@@ -1,0 +1,39 @@
+{
+ "model": "dinov2_vits14_448x448_float.tflite",
+ "images": 20,
+ "patches": 20480,
+ "cosine": {
+  "median": 0.9994679093360901,
+  "p1": 0.9983925819396973,
+  "min": 0.9929813146591187
+ },
+ "npu_first_result_s": 28.12,
+ "npu_perf_mode_1": {
+  "invoke_ms": {
+   "mean": 42.83,
+   "p50": 42.76,
+   "p90": 43.43
+  },
+  "with_resize_and_copies_ms": {
+   "mean": 47.26,
+   "p50": 47.12,
+   "p90": 47.91
+  },
+  "runs": 50
+ },
+ "cpu_8_threads": {
+  "invoke_ms": {
+   "mean": 312.9,
+   "p50": 312.0,
+   "p90": 313.59
+  },
+  "with_resize_and_copies_ms": {
+   "mean": 314.55,
+   "p50": 314.53,
+   "p90": 315.36
+  },
+  "runs": 10
+ },
+ "governor": "schedutil",
+ "soc_c": 60.3
+}

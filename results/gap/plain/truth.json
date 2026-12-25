@@ -1,0 +1,13 @@
+{
+ "mask_iou": 0.923,
+ "shift_true": [
+  -258.1,
+  105.3
+ ],
+ "shift_app": [
+  -260,
+  113
+ ],
+ "landing_error_px": 7.9,
+ "gear_width_px": 137
+}

@@ -1,0 +1,22 @@
+{
+ "references": 135,
+ "references_without_area": 0,
+ "empty_compartments": 143,
+ "good_compartments": 120,
+ "missing_checks": 1152,
+ "found": 1.0,
+ "missed": 0.0,
+ "fitted_checks": 1080,
+ "false_alarm": 0.46944444444444444,
+ "cannot_tell": 0.17025089605734767,
+ "verdicts": {
+  "missing": {
+   "missing": 1152
+  },
+  "fitted": {
+   "done": 193,
+   "missing": 507,
+   "cannot tell": 380
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "compile_job": "jgdjloykg",
+ "file": "dinov2_vits14_672x672_float.tflite",
+ "bytes": 89719104,
+ "wrapper_gap": 0.0,
+ "profile_job": "jpxw2y8j5",
+ "farm_layers": {
+  "NPU": 534
+ },
+ "farm_ms": 114.373
+}

@@ -1,0 +1,36 @@
+# internal working files (never public)
+AGENTS.md
+CLAUDE.md
+PLAN.md
+NOTES.md
+HANDOFF.md
+SHOTLIST.md
+.claude/
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+# big or licensed data stays in ~/Datasets
+data/
+datasets/
+# launch kit, launch log and video masters (videos ship as release assets; launch skill)
+media/
+
+# working notes, models and downloads
+notes/
+models/
+*.onnx
+*.tflite
+
+# look tests on dataset frames
+looks/*.png
+
+# big generated CAD files: rebuild with cad/build.py
+cad/*.sc
+cad/*.sc.bak
+cad/stl/
+!cad/NOTES.md
+results/gap/**/*.png
+results/gap/**/*.mp4

@@ -1,0 +1,203 @@
+{
+ "rear cover": {
+  "references": 10,
+  "area_patches_median": 99.0,
+  "missing_checks": 343,
+  "found": 1.0,
+  "missed": 0.0,
+  "fitted_checks": 330,
+  "false_alarm": 0.0,
+  "cannot_tell": 0.0,
+  "right_place": 1.0,
+  "auroc": 1.0,
+  "verdicts": {
+   "missing": {
+    "missing": 343
+   },
+   "fitted": {
+    "done": 330
+   }
+  },
+  "worst_reference": [
+   "33",
+   {
+    "missing": 1.0,
+    "fitted": 1.0
+   }
+  ]
+ },
+ "tube": {
+  "references": 9,
+  "area_patches_median": 146.0,
+  "missing_checks": 305,
+  "found": 1.0,
+  "missed": 0.0,
+  "fitted_checks": 840,
+  "false_alarm": 0.0,
+  "cannot_tell": 0.0,
+  "right_place": 0.6950819672131148,
+  "auroc": 1.0,
+  "verdicts": {
+   "missing": {
+    "missing": 305
+   },
+   "fitted": {
+    "done": 840
+   }
+  },
+  "worst_reference": [
+   "33",
+   {
+    "missing": 1.0,
+    "fitted": 1.0
+   }
+  ]
+ },
+ "piston": {
+  "references": 6,
+  "area_patches_median": 43.5,
+  "missing_checks": 574,
+  "found": 1.0,
+  "missed": 0.0,
+  "fitted_checks": 78,
+  "false_alarm": 0.01282051282051282,
+  "cannot_tell": 0.02147239263803681,
+  "right_place": 1.0,
+  "auroc": 1.0,
+  "verdicts": {
+   "missing": {
+    "missing": 574
+   },
+   "fitted": {
+    "cannot tell": 14,
+    "done": 63,
+    "wrong": 1
+   },
+   "piston without rod": {
+    "done": 1,
+    "cannot tell": 1,
+    "wrong": 2
+   }
+  },
+  "worst_reference": [
+   "35",
+   {
+    "missing": 1.0,
+    "fitted": 0.0
+   }
+  ]
+ },
+ "front cover": {
+  "references": 1,
+  "area_patches_median": 129.0,
+  "missing_checks": 13,
+  "found": 1.0,
+  "missed": 0.0,
+  "fitted_checks": 9,
+  "false_alarm": 0.0,
+  "cannot_tell": 0.0,
+  "right_place": 1.0,
+  "auroc": 1.0,
+  "verdicts": {
+   "missing": {
+    "missing": 13
+   },
+   "wrong cover": {
+    "done": 10,
+    "cannot tell": 3
+   },
+   "fitted": {
+    "done": 9
+   },
+   "front cover, no piston": {
+    "done": 7
+   }
+  },
+  "worst_reference": [
+   "67",
+   {
+    "missing": 1.0,
+    "fitted": 1.0
+   }
+  ]
+ },
+ "top nut": {
+  "references": 14,
+  "area_patches_median": 27.0,
+  "missing_checks": 317,
+  "found": 0.9652996845425867,
+  "missed": 0.0,
+  "fitted_checks": 210,
+  "false_alarm": 0.0,
+  "cannot_tell": 0.020872865275142316,
+  "right_place": 1.0,
+  "auroc": 1.0,
+  "verdicts": {
+   "top nut, no piston": {
+    "wrong": 35,
+    "done": 1
+   },
+   "fitted": {
+    "done": 210
+   },
+   "missing": {
+    "missing": 298,
+    "cannot tell": 11,
+    "wrong": 8
+   }
+  },
+  "worst_reference": [
+   "33",
+   {
+    "missing": 0.739,
+    "fitted": 1.0
+   }
+  ]
+ },
+ "tie-rod nuts (small, no bar)": {
+  "references": 14,
+  "spots_found_of_4_mean": 3.7142857142857144,
+  "missing_checks": 2018,
+  "found": 0.9851337958374629,
+  "fitted_checks": 2230,
+  "false_alarm": 0.0053811659192825115,
+  "cannot_tell": 0.01647834274952919,
+  "auroc": 0.9999442239574768,
+  "verdicts": {
+   "missing": {
+    "missing": 1988,
+    "cannot tell": 30
+   },
+   "fitted": {
+    "done": 2178,
+    "wrong": 10,
+    "cannot tell": 40,
+    "missing": 2
+   }
+  }
+ },
+ "tie rods (small, no bar)": {
+  "references": 4,
+  "spots_found_of_4_mean": 4.0,
+  "missing_checks": 206,
+  "found": 0.9271844660194175,
+  "fitted_checks": 398,
+  "false_alarm": 0.06281407035175879,
+  "cannot_tell": 0.06291390728476821,
+  "auroc": 0.9620798165585207,
+  "verdicts": {
+   "missing": {
+    "missing": 186,
+    "done": 5,
+    "wrong": 5,
+    "cannot tell": 10
+   },
+   "fitted": {
+    "done": 345,
+    "wrong": 9,
+    "cannot tell": 28,
+    "missing": 16
+   }
+  }
+ }
+}

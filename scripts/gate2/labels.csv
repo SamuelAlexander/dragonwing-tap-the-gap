@@ -1,0 +1,623 @@
+file,trial,person,frame,state,small_parts_present,hand_in_view
+t001_f00068.png,1,1,68,empty,,0
+t001_f00212.png,1,1,212,nuts,TL TR BL BR,0
+t001_f00246.png,1,1,246,nuts,TL TR BL BR,0
+t001_f00282.png,1,1,282,rear cover,,1
+t001_f00306.png,1,1,306,rear cover,,0
+t001_f00344.png,1,1,344,tube,,0
+t001_f00376.png,1,1,376,tube,,1
+t001_f00386.png,1,1,386,tube,,0
+t001_f00438.png,1,1,438,tube,,0
+t001_f00450.png,1,1,450,tube,,1
+t001_f00468.png,1,1,468,tube,,0
+t001_f00504.png,1,1,504,tube,,0
+t001_f00528.png,1,1,528,tube,,1
+t001_f00666.png,1,1,666,tube,,1
+t001_f00746.png,1,1,746,tube,,0
+t001_f00860.png,1,1,860,tube,,0
+t001_f00896.png,1,1,896,tube,,0
+t001_f00918.png,1,1,918,tube,,1
+t001_f01028.png,1,1,1028,tube,,0
+t001_f01142.png,1,1,1142,piston,,0
+t001_f01162.png,1,1,1162,piston,,0
+t001_f01180.png,1,1,1180,piston,,1
+t001_f01224.png,1,1,1224,front cover,,0
+t001_f01316.png,1,1,1316,front cover,TL TR BL BR,1
+t001_f01474.png,1,1,1474,front cover,TL TR BL BR,1
+t001_f01582.png,1,1,1582,top nut,,1
+t001_f01628.png,1,1,1628,top nut,,0
+t003_f00084.png,3,1,84,empty,,0
+t003_f00232.png,3,1,232,nuts,TL TR BL,0
+t003_f00266.png,3,1,266,nuts,TL TR BL BR,0
+t003_f00290.png,3,1,290,nuts,TL TR BL BR,0
+t003_f00382.png,3,1,382,rear cover,,0
+t003_f00454.png,3,1,454,tube,,0
+t003_f00472.png,3,1,472,tube,,0
+t003_f00540.png,3,1,540,tube,,0
+t003_f00582.png,3,1,582,tube,,0
+t003_f00636.png,3,1,636,tube,,0
+t003_f00816.png,3,1,816,tube,,0
+t003_f00874.png,3,1,874,tube,,0
+t003_f01026.png,3,1,1026,tube,,0
+t003_f01076.png,3,1,1076,tube,,0
+t003_f01216.png,3,1,1216,tube,,0
+t003_f01252.png,3,1,1252,tube,,0
+t003_f01318.png,3,1,1318,rear cover,,1
+t003_f01356.png,3,1,1356,tube,,1
+t003_f01442.png,3,1,1442,tube,,0
+t003_f01506.png,3,1,1506,tube,,0
+t003_f01582.png,3,1,1582,piston,,0
+t003_f01630.png,3,1,1630,front cover,,0
+t003_f01652.png,3,1,1652,front cover,TL,0
+t003_f01706.png,3,1,1706,front cover,TL TR BL BR,0
+t003_f01854.png,3,1,1854,front cover,TL TR BL BR,0
+t003_f01882.png,3,1,1882,front cover,TL TR BL BR,0
+t003_f02020.png,3,1,2020,top nut,,0
+t003_f02092.png,3,1,2092,top nut,,0
+t005_f00058.png,5,1,58,empty,,1
+t005_f00134.png,5,1,134,nuts,TL,1
+t005_f00150.png,5,1,150,nuts,TL BL,1
+t005_f00162.png,5,1,162,nuts,TL BL BR,1
+t005_f00184.png,5,1,184,nuts,TL TR BL BR,0
+t005_f00218.png,5,1,218,nuts,TL TR BL BR,0
+t005_f00256.png,5,1,256,rear cover,,0
+t005_f00282.png,5,1,282,rear cover,,0
+t005_f00338.png,5,1,338,tube,,0
+t005_f00404.png,5,1,404,tube,,0
+t005_f00466.png,5,1,466,tube,,1
+t005_f00538.png,5,1,538,tube,,1
+t005_f00576.png,5,1,576,tube,,0
+t005_f00616.png,5,1,616,tube,,0
+t005_f00718.png,5,1,718,tube,,0
+t005_f00800.png,5,1,800,tube,,0
+t005_f00926.png,5,1,926,tube,,0
+t005_f01036.png,5,1,1036,"front cover, no piston",,1
+t005_f01072.png,5,1,1072,"front cover, no piston",,0
+t005_f01106.png,5,1,1106,"front cover, no piston",TL,0
+t005_f01148.png,5,1,1148,tube,,1
+t005_f01228.png,5,1,1228,piston,,0
+t005_f01278.png,5,1,1278,front cover,,0
+t005_f01316.png,5,1,1316,front cover,TL,0
+t005_f01384.png,5,1,1384,front cover,TL TR BL BR,0
+t005_f01614.png,5,1,1614,front cover,TL TR BL BR,0
+t005_f01888.png,5,1,1888,top nut,,0
+t007_f00084.png,7,1,84,empty,,0
+t007_f00186.png,7,1,186,nuts,TL,0
+t007_f00204.png,7,1,204,nuts,TL TR,0
+t007_f00234.png,7,1,234,nuts,TL TR BL,0
+t007_f00280.png,7,1,280,nuts,TL TR BL BR,0
+t007_f00308.png,7,1,308,rear cover,,0
+t007_f00340.png,7,1,340,rear cover,,0
+t007_f00368.png,7,1,368,tube,,0
+t007_f00466.png,7,1,466,tube,,0
+t007_f00482.png,7,1,482,tube,,0
+t007_f00498.png,7,1,498,tube,,1
+t007_f00542.png,7,1,542,tube,,0
+t007_f00568.png,7,1,568,tube,,0
+t007_f00582.png,7,1,582,tube,,0
+t007_f00616.png,7,1,616,tube,,0
+t007_f00722.png,7,1,722,tube,,0
+t007_f00858.png,7,1,858,piston,,0
+t007_f00952.png,7,1,952,front cover,,0
+t007_f00982.png,7,1,982,front cover,,0
+t007_f01010.png,7,1,1010,front cover,TL,0
+t007_f01066.png,7,1,1066,front cover,TL TR BL BR,0
+t007_f01086.png,7,1,1086,front cover,TL TR BL BR,0
+t007_f01250.png,7,1,1250,front cover,TL TR BL BR,0
+t007_f01386.png,7,1,1386,top nut,,0
+t009_f00060.png,9,1,60,empty,,0
+t009_f00136.png,9,1,136,nuts,TL,1
+t009_f00152.png,9,1,152,nuts,TL TR,0
+t009_f00240.png,9,1,240,nuts,TL TR BL BR,0
+t009_f00288.png,9,1,288,rear cover,,0
+t009_f00352.png,9,1,352,tube,,0
+t009_f00398.png,9,1,398,tube,,1
+t009_f00430.png,9,1,430,tube,,1
+t009_f00442.png,9,1,442,tube,,0
+t009_f00468.png,9,1,468,tube,,0
+t009_f00644.png,9,1,644,piston,,0
+t009_f00700.png,9,1,700,front cover,,0
+t009_f00782.png,9,1,782,front cover,TL TR BL BR,0
+t009_f00922.png,9,1,922,front cover,TL TR BL BR,0
+t009_f01044.png,9,1,1044,top nut,,0
+t011_f00060.png,11,1,60,empty,,0
+t011_f00128.png,11,1,128,nuts,TL,0
+t011_f00154.png,11,1,154,nuts,TL BL BR,0
+t011_f00174.png,11,1,174,nuts,TL TR BL BR,0
+t011_f00282.png,11,1,282,tube,,1
+t011_f00320.png,11,1,320,tube,,0
+t011_f00354.png,11,1,354,tube,,1
+t011_f00368.png,11,1,368,tube,,1
+t011_f00392.png,11,1,392,tube,,1
+t011_f00486.png,11,1,486,tube,,0
+t011_f00500.png,11,1,500,tube,,0
+t011_f00610.png,11,1,610,piston,,0
+t011_f00646.png,11,1,646,front cover,,1
+t011_f00696.png,11,1,696,front cover,TL TR BL BR,0
+t011_f00788.png,11,1,788,front cover,TL TR BL BR,0
+t011_f00876.png,11,1,876,top nut,,0
+t013_f00058.png,13,2,58,empty,,0
+t013_f00126.png,13,2,126,empty,,0
+t013_f00152.png,13,2,152,empty,,1
+t013_f00214.png,13,2,214,nuts,TR,1
+t013_f00234.png,13,2,234,nuts,TL TR,1
+t013_f00266.png,13,2,266,nuts,TL TR BL,1
+t013_f00306.png,13,2,306,nuts,TL TR BL BR,0
+t013_f00388.png,13,2,388,tube,,0
+t013_f00478.png,13,2,478,tube,,0
+t013_f00498.png,13,2,498,tube,,0
+t013_f00530.png,13,2,530,tube,,1
+t013_f00580.png,13,2,580,tube,,1
+t013_f00854.png,13,2,854,front cover,,1
+t013_f00980.png,13,2,980,front cover,TL TR BL BR,0
+t013_f01162.png,13,2,1162,front cover,TL TR BL BR,0
+t013_f01264.png,13,2,1264,top nut,,0
+t015_f00032.png,15,2,32,top nut,,0
+t015_f00172.png,15,2,172,front cover,TL TR BL BR,0
+t015_f00538.png,15,2,538,front cover,TL TR BL BR,0
+t015_f00612.png,15,2,612,front cover,,0
+t015_f00660.png,15,2,660,piston,,0
+t015_f00872.png,15,2,872,nuts,TL TR BL BR,1
+t015_f00904.png,15,2,904,nuts,TL TR BL BR,0
+t015_f00976.png,15,2,976,empty,,0
+t015_f00998.png,15,2,998,empty,,0
+t015_f01042.png,15,2,1042,empty,,0
+t015_f01308.png,15,2,1308,empty,,1
+t015_f01362.png,15,2,1362,empty,,0
+t015_f01820.png,15,2,1820,empty,,0
+t017_f00118.png,17,2,118,empty,,0
+t017_f00258.png,17,2,258,empty,,0
+t017_f00298.png,17,2,298,nuts,BR,0
+t017_f00486.png,17,2,486,rear cover,,0
+t017_f00530.png,17,2,530,rear cover,,0
+t017_f00586.png,17,2,586,tube,,0
+t017_f00626.png,17,2,626,tube,,1
+t017_f00668.png,17,2,668,tube,,0
+t017_f00878.png,17,2,878,tube,,0
+t017_f01026.png,17,2,1026,piston,,0
+t017_f01092.png,17,2,1092,front cover,,0
+t017_f01394.png,17,2,1394,front cover,TL TR BL BR,0
+t017_f01518.png,17,2,1518,top nut,,0
+t020_f00044.png,20,2,44,empty,,0
+t020_f00210.png,20,2,210,rear cover,,0
+t020_f00256.png,20,2,256,rear cover,,0
+t020_f00284.png,20,2,284,rear cover,,0
+t020_f00556.png,20,2,556,front cover,TL TR BL BR,0
+t020_f00648.png,20,2,648,front cover,TL TR BL BR,0
+t020_f00756.png,20,2,756,top nut,,0
+t022_f00070.png,22,3,70,empty,,0
+t022_f00150.png,22,3,150,empty,,1
+t022_f00232.png,22,3,232,nuts,TL TR BL BR,1
+t022_f00280.png,22,3,280,rear cover,,1
+t022_f00308.png,22,3,308,rear cover,,1
+t022_f00330.png,22,3,330,rear cover,,1
+t022_f00348.png,22,3,348,rear cover,,1
+t022_f00418.png,22,3,418,tube,,1
+t022_f00482.png,22,3,482,tube,,1
+t022_f00518.png,22,3,518,tube,,1
+t022_f00554.png,22,3,554,tube,,1
+t022_f00594.png,22,3,594,tube,,1
+t022_f00648.png,22,3,648,tube,,1
+t022_f00764.png,22,3,764,tube,,0
+t022_f00856.png,22,3,856,piston,,1
+t022_f00966.png,22,3,966,front cover,,1
+t022_f01090.png,22,3,1090,front cover,TL TR BL BR,0
+t022_f01226.png,22,3,1226,front cover,TL TR BL BR,0
+t022_f01324.png,22,3,1324,top nut,,0
+t024_f00116.png,24,3,116,empty,,0
+t024_f00374.png,24,3,374,nuts,TL TR BL BR,1
+t024_f01090.png,24,3,1090,tube,,1
+t024_f01154.png,24,3,1154,tube,,1
+t024_f01538.png,24,3,1538,front cover,,1
+t024_f01548.png,24,3,1548,front cover,,1
+t024_f01676.png,24,3,1676,front cover,TL TR BL BR,1
+t024_f01978.png,24,3,1978,top nut,,0
+t026_f00096.png,26,3,96,empty,,1
+t026_f00264.png,26,3,264,nuts,TL TR BL BR,1
+t026_f00304.png,26,3,304,rear cover,,1
+t026_f00406.png,26,3,406,tube,,1
+t026_f00512.png,26,3,512,tube,,1
+t026_f00546.png,26,3,546,tube,,1
+t026_f00578.png,26,3,578,tube,,1
+t026_f00840.png,26,3,840,front cover,TL TR BL BR,0
+t026_f00982.png,26,3,982,front cover,TL TR BL BR,1
+t026_f01078.png,26,3,1078,top nut,,0
+t029_f00060.png,29,3,60,empty,,0
+t029_f00200.png,29,3,200,nuts,TL TR BL BR,1
+t029_f00272.png,29,3,272,tube,,0
+t029_f00296.png,29,3,296,tube,,1
+t029_f00346.png,29,3,346,tube,,1
+t029_f00738.png,29,3,738,front cover,TL TR BL BR,1
+t029_f00816.png,29,3,816,top nut,,0
+t031_f00052.png,31,3,52,empty,,0
+t031_f00180.png,31,3,180,tube,,1
+t031_f00412.png,31,3,412,front cover,TL TR BL BR,0
+t031_f00502.png,31,3,502,top nut,,0
+t033_f00040.png,33,4,40,empty,,0
+t033_f00126.png,33,4,126,empty,,0
+t033_f00136.png,33,4,136,empty,,1
+t033_f00176.png,33,4,176,nuts,TL TR,1
+t033_f00252.png,33,4,252,nuts,TL TR BL BR,0
+t033_f00352.png,33,4,352,rear cover,,1
+t033_f00382.png,33,4,382,rear cover,,0
+t033_f00454.png,33,4,454,tube,,0
+t033_f00582.png,33,4,582,tube,,1
+t033_f00676.png,33,4,676,tube,,1
+t033_f00720.png,33,4,720,tube,,1
+t033_f00822.png,33,4,822,tube,,1
+t033_f00932.png,33,4,932,tube,,1
+t033_f00974.png,33,4,974,piston,,1
+t033_f00996.png,33,4,996,piston,,1
+t033_f01124.png,33,4,1124,front cover,?,0
+t033_f01298.png,33,4,1298,front cover,TL TR BL BR,1
+t033_f01324.png,33,4,1324,front cover,TL TR BL BR,1
+t033_f01656.png,33,4,1656,front cover,TL TR BL BR,0
+t033_f01748.png,33,4,1748,top nut,,0
+t035_f00068.png,35,4,68,empty,,0
+t035_f00252.png,35,4,252,nuts,TL TR BL BR,0
+t035_f00322.png,35,4,322,nuts,TL TR BL BR,0
+t035_f00390.png,35,4,390,rear cover,,0
+t035_f00418.png,35,4,418,rear cover,,0
+t035_f00464.png,35,4,464,rear cover,,1
+t035_f00524.png,35,4,524,rear cover,,1
+t035_f00736.png,35,4,736,rear cover,,1
+t035_f00804.png,35,4,804,rear cover,,1
+t035_f01022.png,35,4,1022,rear cover,,1
+t035_f01044.png,35,4,1044,rear cover,,1
+t035_f01264.png,35,4,1264,rear cover,,1
+t035_f01482.png,35,4,1482,rear cover,,0
+t035_f01588.png,35,4,1588,tube,,1
+t035_f01710.png,35,4,1710,rear cover,,0
+t035_f01780.png,35,4,1780,tube,,0
+t035_f01812.png,35,4,1812,tube,,0
+t035_f01850.png,35,4,1850,tube,,0
+t035_f02034.png,35,4,2034,tube,,0
+t035_f02118.png,35,4,2118,piston,,0
+t035_f02228.png,35,4,2228,front cover,?,1
+t035_f02246.png,35,4,2246,front cover,?,0
+t035_f02266.png,35,4,2266,front cover,TL,1
+t035_f02352.png,35,4,2352,front cover,TL TR BL BR,0
+t035_f02392.png,35,4,2392,front cover,TL TR BL BR,0
+t037_f00030.png,37,4,30,empty,,0
+t037_f00086.png,37,4,86,empty,,0
+t037_f00124.png,37,4,124,empty,,1
+t037_f00204.png,37,4,204,nuts,TL TR BL,0
+t037_f00226.png,37,4,226,nuts,TL TR BL BR,1
+t037_f00268.png,37,4,268,rear cover,,1
+t037_f00354.png,37,4,354,tube,,1
+t037_f00424.png,37,4,424,tube,,0
+t037_f00464.png,37,4,464,tube,,0
+t037_f00484.png,37,4,484,tube,,0
+t037_f00572.png,37,4,572,tube,,0
+t037_f00664.png,37,4,664,piston,,0
+t037_f00734.png,37,4,734,piston,,0
+t037_f00804.png,37,4,804,wrong cover,,0
+t037_f00822.png,37,4,822,wrong cover,,0
+t037_f00858.png,37,4,858,wrong cover,,1
+t037_f01146.png,37,4,1146,front cover,TL TR BL BR,0
+t037_f01204.png,37,4,1204,front cover,TL TR BL BR,0
+t037_f01308.png,37,4,1308,top nut,,0
+t039_f00072.png,39,4,72,empty,,0
+t039_f00152.png,39,4,152,empty,,1
+t039_f00180.png,39,4,180,nuts,TL TR,1
+t039_f00220.png,39,4,220,nuts,TL TR BL BR,0
+t039_f00232.png,39,4,232,nuts,TL TR BL BR,1
+t039_f00288.png,39,4,288,rear cover,,1
+t039_f00338.png,39,4,338,rear cover,,1
+t039_f00424.png,39,4,424,rear cover,,1
+t039_f00506.png,39,4,506,rear cover,,1
+t039_f00572.png,39,4,572,rear cover,,0
+t039_f00608.png,39,4,608,rear cover,,0
+t039_f00630.png,39,4,630,rear cover,,1
+t039_f00864.png,39,4,864,front cover,,0
+t039_f01140.png,39,4,1140,front cover,TL TR BL BR,0
+t039_f01232.png,39,4,1232,top nut,,0
+t041_f00106.png,41,5,106,empty,,0
+t041_f00232.png,41,5,232,nuts,TL,0
+t041_f00250.png,41,5,250,nuts,TL TR,0
+t041_f00282.png,41,5,282,nuts,TL TR BL,0
+t041_f00316.png,41,5,316,nuts,TL TR BL BR,0
+t041_f00360.png,41,5,360,nuts,TL TR BL BR,1
+t041_f00480.png,41,5,480,rear cover,,1
+t041_f00492.png,41,5,492,rear cover,,1
+t041_f00566.png,41,5,566,tube,,1
+t041_f00580.png,41,5,580,tube,,0
+t041_f00608.png,41,5,608,tube,,0
+t041_f00706.png,41,5,706,tube,,0
+t041_f00736.png,41,5,736,tube,,1
+t041_f00756.png,41,5,756,tube,,1
+t041_f00866.png,41,5,866,tube,,0
+t041_f00948.png,41,5,948,tube,,1
+t041_f00980.png,41,5,980,tube,,0
+t041_f01044.png,41,5,1044,tube,,0
+t041_f01078.png,41,5,1078,tube,,1
+t041_f01142.png,41,5,1142,tube,,1
+t041_f01216.png,41,5,1216,tube,,1
+t041_f01238.png,41,5,1238,tube,,1
+t041_f01460.png,41,5,1460,tube,,0
+t041_f01548.png,41,5,1548,wrong cover,,0
+t041_f01666.png,41,5,1666,wrong cover,,0
+t041_f01702.png,41,5,1702,wrong cover,,0
+t041_f01944.png,41,5,1944,wrong cover,,0
+t041_f02030.png,41,5,2030,wrong cover,,1
+t041_f02134.png,41,5,2134,wrong cover,,0
+t041_f02170.png,41,5,2170,"front cover, no piston",,1
+t041_f02226.png,41,5,2226,"front cover, no piston",TL TR BL BR,1
+t041_f02406.png,41,5,2406,"front cover, no piston",TL TR BL BR,0
+t041_f02546.png,41,5,2546,"top nut, no piston",TL TR BL BR,0
+t041_f02628.png,41,5,2628,"top nut, no piston",TL TR BL BR,0
+t041_f02694.png,41,5,2694,"top nut, no piston",TL TR BL BR,1
+t041_f03018.png,41,5,3018,"front cover, no piston",,0
+t041_f03186.png,41,5,3186,wrong cover,,1
+t041_f03224.png,41,5,3224,front cover,,1
+t041_f03252.png,41,5,3252,front cover,TL,1
+t041_f03500.png,41,5,3500,top nut,,0
+t043_f00136.png,43,5,136,empty,,0
+t043_f00334.png,43,5,334,nuts,TL TR,1
+t043_f00450.png,43,5,450,nuts,TL TR BL BR,0
+t043_f00600.png,43,5,600,nuts,TL TR BL BR,0
+t043_f00686.png,43,5,686,nuts,TL TR BL BR,0
+t043_f00930.png,43,5,930,nuts,TL TR BL BR,1
+t043_f01038.png,43,5,1038,nuts,TL TR BL BR,1
+t043_f01274.png,43,5,1274,nuts,TL TR BL BR,0
+t043_f01294.png,43,5,1294,nuts,TL TR BL BR,0
+t043_f01334.png,43,5,1334,nuts,TL TR BL BR,1
+t043_f01348.png,43,5,1348,nuts,TL TR BL BR,1
+t043_f01414.png,43,5,1414,nuts,TL TR BL BR,0
+t043_f01502.png,43,5,1502,nuts,TL TR BL BR,0
+t043_f01596.png,43,5,1596,nuts,TL TR BL BR,0
+t043_f01658.png,43,5,1658,nuts,TL TR BL BR,0
+t043_f01710.png,43,5,1710,nuts,TL TR BL BR,1
+t043_f02212.png,43,5,2212,tube,,0
+t043_f02308.png,43,5,2308,tube,,1
+t043_f02716.png,43,5,2716,tube,,0
+t043_f02950.png,43,5,2950,tube,,0
+t043_f03154.png,43,5,3154,piston,,0
+t043_f03176.png,43,5,3176,piston,,1
+t043_f03236.png,43,5,3236,front cover,,1
+t043_f03620.png,43,5,3620,front cover,TL TR BL BR,0
+t043_f03806.png,43,5,3806,top nut,,0
+t045_f00058.png,45,5,58,empty,,0
+t045_f00126.png,45,5,126,empty,,0
+t045_f00150.png,45,5,150,nuts,TL,1
+t045_f00244.png,45,5,244,nuts,TL TR BL BR,0
+t045_f00390.png,45,5,390,rear cover,,0
+t045_f00498.png,45,5,498,tube,,0
+t045_f00528.png,45,5,528,tube,,0
+t045_f00546.png,45,5,546,tube,,0
+t045_f00640.png,45,5,640,tube,,0
+t045_f00652.png,45,5,652,tube,,1
+t045_f00738.png,45,5,738,tube,,1
+t045_f01098.png,45,5,1098,piston,,0
+t045_f01298.png,45,5,1298,front cover,TL TR BL BR,0
+t045_f01488.png,45,5,1488,front cover,TL TR BL BR,0
+t045_f01616.png,45,5,1616,top nut,,0
+t047_f00040.png,47,6,40,empty,,0
+t047_f00084.png,47,6,84,empty,,0
+t047_f00116.png,47,6,116,empty,,0
+t047_f00234.png,47,6,234,nuts,TL TR BL BR,1
+t047_f00262.png,47,6,262,nuts,TL TR BL BR,1
+t047_f00344.png,47,6,344,tube,,1
+t047_f00374.png,47,6,374,tube,,1
+t047_f00438.png,47,6,438,tube,,1
+t047_f00462.png,47,6,462,tube,,1
+t047_f00502.png,47,6,502,tube,,1
+t047_f00512.png,47,6,512,tube,,1
+t047_f00532.png,47,6,532,tube,,1
+t047_f00562.png,47,6,562,tube,,0
+t047_f00702.png,47,6,702,piston,,1
+t047_f00910.png,47,6,910,front cover,,1
+t047_f01270.png,47,6,1270,top nut,,0
+t049_f00108.png,49,6,108,empty,,0
+t049_f00318.png,49,6,318,nuts,TL TR BL BR,1
+t049_f00366.png,49,6,366,nuts,TL TR BL BR,1
+t049_f00418.png,49,6,418,nuts,TL TR BL BR,1
+t049_f00444.png,49,6,444,nuts,TL TR BL BR,0
+t049_f00466.png,49,6,466,nuts,TL TR BL BR,0
+t049_f00620.png,49,6,620,tube,,0
+t049_f00638.png,49,6,638,tube,,1
+t049_f00748.png,49,6,748,tube,,1
+t049_f00774.png,49,6,774,tube,,1
+t049_f00876.png,49,6,876,tube,,1
+t049_f00902.png,49,6,902,tube,,1
+t049_f00928.png,49,6,928,tube,,0
+t049_f00982.png,49,6,982,tube,,1
+t049_f01058.png,49,6,1058,tube,,0
+t049_f01462.png,49,6,1462,front cover,BL,0
+t049_f01770.png,49,6,1770,front cover,TL TR BL BR,1
+t049_f01896.png,49,6,1896,top nut,,0
+t051_f00096.png,51,6,96,empty,,0
+t051_f00448.png,51,6,448,tube,,1
+t051_f00868.png,51,6,868,front cover,,1
+t051_f01192.png,51,6,1192,top nut,,0
+t053_f00024.png,53,6,24,empty,,0
+t053_f00074.png,53,6,74,empty,,1
+t053_f01046.png,53,6,1046,top nut,,0
+t055_f00090.png,55,7,90,empty,,0
+t055_f00264.png,55,7,264,nuts,TL TR BL BR,1
+t055_f00348.png,55,7,348,rear cover,,1
+t055_f00402.png,55,7,402,tube,,1
+t055_f00426.png,55,7,426,tube,,1
+t055_f00458.png,55,7,458,tube,,0
+t055_f00518.png,55,7,518,tube,,1
+t055_f00588.png,55,7,588,tube,,0
+t055_f00632.png,55,7,632,tube,,0
+t055_f00678.png,55,7,678,tube,,0
+t055_f00776.png,55,7,776,tube,,0
+t055_f00860.png,55,7,860,piston,,1
+t055_f00950.png,55,7,950,front cover,,0
+t055_f01054.png,55,7,1054,front cover,TL TR BL BR,0
+t055_f01314.png,55,7,1314,front cover,TL TR BL BR,1
+t055_f01344.png,55,7,1344,front cover,TL TR BL BR,1
+t055_f01376.png,55,7,1376,front cover,TL TR BL BR,0
+t055_f01486.png,55,7,1486,top nut,,0
+t057_f00070.png,57,7,70,empty,,0
+t057_f00172.png,57,7,172,nuts,TL,0
+t057_f00210.png,57,7,210,nuts,TL BL BR,0
+t057_f00244.png,57,7,244,nuts,TL TR BL BR,0
+t057_f00300.png,57,7,300,rear cover,,0
+t057_f00404.png,57,7,404,rear cover,,0
+t057_f00580.png,57,7,580,rear cover,,0
+t057_f00768.png,57,7,768,tube,,0
+t057_f00808.png,57,7,808,tube,,0
+t057_f01124.png,57,7,1124,wrong cover,,1
+t057_f01300.png,57,7,1300,wrong cover,,1
+t057_f01356.png,57,7,1356,wrong cover,,1
+t057_f01518.png,57,7,1518,front cover,TL TR BL BR,1
+t057_f01720.png,57,7,1720,front cover,TL TR BL BR,0
+t057_f01864.png,57,7,1864,top nut,,0
+t059_f00070.png,59,7,70,empty,,0
+t059_f00158.png,59,7,158,nuts,BL,1
+t059_f00206.png,59,7,206,nuts,TL BL BR,0
+t059_f00244.png,59,7,244,nuts,TL TR BL BR,0
+t059_f00274.png,59,7,274,nuts,TL TR BL BR,1
+t059_f00320.png,59,7,320,rear cover,,0
+t059_f00402.png,59,7,402,tube,,0
+t059_f00438.png,59,7,438,tube,,1
+t059_f00502.png,59,7,502,tube,,0
+t059_f00642.png,59,7,642,tube,,0
+t059_f00730.png,59,7,730,tube,,0
+t059_f00856.png,59,7,856,tube,,1
+t059_f00880.png,59,7,880,tube,,0
+t059_f00974.png,59,7,974,piston,,1
+t059_f01044.png,59,7,1044,piston,,1
+t059_f01148.png,59,7,1148,front cover,,1
+t059_f01178.png,59,7,1178,front cover,,1
+t059_f01202.png,59,7,1202,front cover,TL,1
+t059_f01276.png,59,7,1276,front cover,TL TR BL BR,0
+t059_f01466.png,59,7,1466,front cover,TL TR BL BR,0
+t059_f01630.png,59,7,1630,top nut,,0
+t061_f00074.png,61,7,74,empty,,0
+t061_f00162.png,61,7,162,nuts,BR,1
+t061_f00186.png,61,7,186,nuts,BL BR,0
+t061_f00208.png,61,7,208,nuts,TR BL BR,0
+t061_f00308.png,61,7,308,rear cover,,0
+t061_f00386.png,61,7,386,rear cover,,0
+t061_f00446.png,61,7,446,rear cover,,0
+t061_f00472.png,61,7,472,rear cover,,0
+t061_f00522.png,61,7,522,rear cover,,0
+t061_f00622.png,61,7,622,rear cover,,0
+t061_f00776.png,61,7,776,piston,,1
+t061_f00926.png,61,7,926,front cover,TL TR BL BR,0
+t061_f01120.png,61,7,1120,front cover,TL TR BL BR,0
+t061_f01282.png,61,7,1282,top nut,,0
+t063_f00054.png,63,7,54,empty,,0
+t063_f00122.png,63,7,122,nuts,BR,1
+t063_f00156.png,63,7,156,nuts,BL BR,1
+t063_f00204.png,63,7,204,nuts,TL TR BL BR,0
+t063_f00248.png,63,7,248,nuts,TL TR BL BR,0
+t063_f00280.png,63,7,280,rear cover,,1
+t063_f00342.png,63,7,342,tube,,0
+t063_f00376.png,63,7,376,tube,,0
+t063_f00422.png,63,7,422,tube,,0
+t063_f00466.png,63,7,466,tube,,1
+t063_f00488.png,63,7,488,tube,,0
+t063_f00564.png,63,7,564,tube,,0
+t063_f00626.png,63,7,626,"front cover, no piston",,0
+t063_f00686.png,63,7,686,"front cover, no piston",TL TR BL BR,0
+t063_f00844.png,63,7,844,"front cover, no piston",,0
+t063_f00928.png,63,7,928,front cover,,1
+t063_f01114.png,63,7,1114,front cover,TL TR BL BR,0
+t063_f01232.png,63,7,1232,top nut,,0
+t065_f00076.png,65,8,76,empty,,1
+t065_f00160.png,65,8,160,empty,,0
+t065_f00204.png,65,8,204,nuts,BL,1
+t065_f00224.png,65,8,224,nuts,TL BL,1
+t065_f00292.png,65,8,292,nuts,TL TR BL BR,0
+t065_f00356.png,65,8,356,rear cover,,0
+t065_f00402.png,65,8,402,rear cover,,0
+t065_f00532.png,65,8,532,tube,,0
+t065_f00590.png,65,8,590,tube,,1
+t065_f00652.png,65,8,652,tube,,0
+t065_f00732.png,65,8,732,tube,,0
+t065_f00804.png,65,8,804,tube,,0
+t065_f00826.png,65,8,826,tube,,0
+t065_f00852.png,65,8,852,tube,,0
+t065_f00914.png,65,8,914,tube,,0
+t065_f01058.png,65,8,1058,piston,,1
+t065_f01238.png,65,8,1238,front cover,,0
+t065_f01352.png,65,8,1352,front cover,TL TR BL BR,0
+t065_f01572.png,65,8,1572,front cover,TL TR BL BR,0
+t065_f01686.png,65,8,1686,top nut,,0
+t067_f00054.png,67,8,54,empty,,0
+t067_f00120.png,67,8,120,nuts,BL,1
+t067_f00148.png,67,8,148,nuts,TL BL,0
+t067_f00170.png,67,8,170,nuts,TL BL BR,0
+t067_f00218.png,67,8,218,nuts,TL TR BL BR,0
+t067_f00340.png,67,8,340,nuts,TL TR BL BR,0
+t067_f00434.png,67,8,434,rear cover,,0
+t067_f00558.png,67,8,558,tube,,0
+t067_f00656.png,67,8,656,tube,,0
+t067_f00736.png,67,8,736,tube,,0
+t067_f00816.png,67,8,816,tube,,0
+t067_f00916.png,67,8,916,wrong cover,,0
+t067_f00928.png,67,8,928,wrong cover,,0
+t067_f01004.png,67,8,1004,tube,,0
+t067_f01026.png,67,8,1026,tube,,0
+t067_f01082.png,67,8,1082,tube,,0
+t067_f01168.png,67,8,1168,tube,,0
+t067_f01238.png,67,8,1238,piston without rod,,1
+t067_f01266.png,67,8,1266,tube,,1
+t067_f01286.png,67,8,1286,tube,,0
+t067_f01304.png,67,8,1304,tube,,1
+t067_f01322.png,67,8,1322,tube,,1
+t067_f01508.png,67,8,1508,tube,,0
+t067_f01540.png,67,8,1540,tube,,0
+t067_f01582.png,67,8,1582,tube,,1
+t067_f01626.png,67,8,1626,tube,,0
+t067_f01648.png,67,8,1648,tube,,0
+t067_f01742.png,67,8,1742,tube,,0
+t067_f01824.png,67,8,1824,piston,,0
+t067_f01892.png,67,8,1892,front cover,,0
+t067_f01952.png,67,8,1952,front cover,TL,0
+t067_f01998.png,67,8,1998,front cover,TL TR BL BR,0
+t067_f02230.png,67,8,2230,front cover,TL TR BL BR,0
+t067_f02426.png,67,8,2426,front cover,TL TR BL BR,1
+t067_f02512.png,67,8,2512,top nut,,0
+t069_f00016.png,69,8,16,empty,,0
+t069_f00082.png,69,8,82,empty,,0
+t069_f00140.png,69,8,140,empty,,0
+t069_f00160.png,69,8,160,empty,,0
+t069_f00224.png,69,8,224,empty,,0
+t069_f00284.png,69,8,284,empty,,1
+t069_f00352.png,69,8,352,nuts,BL,1
+t069_f00372.png,69,8,372,nuts,TL BL,1
+t069_f00394.png,69,8,394,nuts,TL BL BR,1
+t069_f00438.png,69,8,438,nuts,TL TR BL BR,0
+t069_f00484.png,69,8,484,rear cover,,0
+t069_f00528.png,69,8,528,rear cover,,0
+t069_f00596.png,69,8,596,tube,,0
+t069_f00714.png,69,8,714,tube,,0
+t069_f00844.png,69,8,844,tube,,0
+t069_f00902.png,69,8,902,tube,,0
+t069_f00964.png,69,8,964,tube,,0
+t069_f01002.png,69,8,1002,tube,,0
+t069_f01340.png,69,8,1340,piston,,1
+t069_f01432.png,69,8,1432,wrong cover,,0
+t069_f01476.png,69,8,1476,wrong cover,,0
+t069_f01638.png,69,8,1638,front cover,TL TR BL BR,0
+t069_f01780.png,69,8,1780,front cover,TL TR BL BR,0
+t069_f01896.png,69,8,1896,top nut,,0
+t071_f00062.png,71,8,62,empty,,0
+t071_f00142.png,71,8,142,nuts,BL,0
+t071_f00160.png,71,8,160,nuts,TL BL,0
+t071_f00180.png,71,8,180,nuts,TL BL BR,0
+t071_f00220.png,71,8,220,nuts,TL TR BL BR,0
+t071_f00272.png,71,8,272,rear cover,,1
+t071_f00342.png,71,8,342,rear cover,,0
+t071_f00428.png,71,8,428,rear cover,,0
+t071_f00534.png,71,8,534,rear cover,,0
+t071_f00578.png,71,8,578,rear cover,,0
+t071_f00636.png,71,8,636,tube,,1
+t071_f00660.png,71,8,660,tube,,0
+t071_f00704.png,71,8,704,tube,,0
+t071_f00744.png,71,8,744,tube,,0
+t071_f00804.png,71,8,804,tube,,0
+t071_f00844.png,71,8,844,tube,,0
+t071_f00870.png,71,8,870,tube,,0
+t071_f00976.png,71,8,976,tube,,0
+t071_f01056.png,71,8,1056,tube,,1
+t071_f01224.png,71,8,1224,piston,,0
+t071_f01254.png,71,8,1254,front cover,,1
+t071_f01476.png,71,8,1476,front cover,TL TR BL BR,0
+t071_f01564.png,71,8,1564,top nut,,0

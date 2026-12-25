@@ -1,0 +1,25 @@
+#!/bin/bash
+# ./verify: the project's own pass/fail check, on any computer, no board needed. The board's run is in results/gap/ai/.
+set -u; cd "$(dirname "$0")"; T=$(mktemp -d); trap 'rm -rf "$T"' EXIT; bad=0
+say() { echo "FAIL: $1"; bad=1; }
+own() { if command -v "$1" > /dev/null; then "$@"; else echo "skipped: $1 is a tool of the author's own"; fi; }
+uv run --quiet --no-project --with pytest --with numpy --with opencv-python-headless pytest -q tests > "$T/tests" 2>&1 & A=$!
+own check-claims . > "$T/claims" 2>&1 & B=$!
+own check-prose README.md > "$T/prose" 2>&1 & C=$!
+own check-visuals README.md > "$T/visuals" 2>&1 & D=$!
+own check-brand --strict images media > "$T/brand" 2>&1 & E=$!
+python3 - > "$T/run" 2>&1 <<'PY' & F=$!
+import json
+for name, first, last in (("ai", "ai_b.mp4", "ai_c.mp4"), ("plain", "plain_b.mp4", "plain_c.mp4")):
+    log = json.load(open(f"results/gap/{name}/log.json"))
+    skip, fix = ([r for r in log["frames"] if r["clip"] == c] for c in (first, last))
+    assert len(skip) == 40 and all(r["place"] == "missing" for r in skip), "the skipped gear must be missing in every look"
+    assert skip[-1]["ghost"] and not skip[0]["ghost"], "the see-through gear must come on during the skip"
+    seated = next(i for i, r in enumerate(fix) if r["place"] == "done")
+    assert all(r["place"] == "done" for r in fix[seated:]) and not fix[-1]["ghost"], "after the repair: done, and no see-through gear"
+    truth = json.load(open(f"results/gap/{name}/truth.json"))
+    assert truth["landing_error_px"] <= 8 and truth["mask_iou"] >= .8, "landing or cut-out over its mark"
+print("board runs: every pass mark holds")
+PY
+for j in "$A:tests" "$B:claims" "$C:prose" "$D:visuals" "$E:brand" "$F:run"; do wait "${j%%:*}" || say "${j##*:}"; tail -3 "$T/${j##*:}"; done
+[ $bad = 0 ] && echo "verify: pass"; exit $bad
