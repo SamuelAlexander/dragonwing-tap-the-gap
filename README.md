@@ -13,7 +13,7 @@ Film an assembly step once. If the next person skips the part, a see-through cop
 
 ![A worker in an orange glove brings the cover of a gearbox while a gear still lies in the tray. A see-through copy of the gear rises out of the tray and settles on the empty pin. Then the worker fits the real gear there and the see-through copy goes away](images/hero.gif)
 
-*The workbench video is AI-generated. The see-through gear is the app's: it watched this clip on the board and decided when to show it.*
+*The see-through gear is the app's: it watched this clip on the board and decided when to show it. The workbench video is AI-generated.*
 
 ## The problem
 
@@ -29,25 +29,25 @@ There's a second half to it. "Step 4 failed" on a screen doesn't help much when 
 
 ![Blue gloves pick a steel gear out of a blue tray and fit it on the last empty pin of the gearbox](images/teach.gif)
 
-*This 5 second clip is all the teaching the app gets.*
+*This 5 second clip is all the teaching the app gets. It is AI-generated.*
 
 **Compare.** The app takes the first still picture and the last one and asks the model where they differ. Two places stand out: the tray, where the gear was, and the pin, where it is now. The place that changed first is where the part came from. Then it cuts the gear out of the first picture.
 
 ![The picture goes dark and two groups of squares light up, over the tray and over the pin. Then the gear is cut out and moves along an arc from the tray to the pin](images/compare.gif)
 
-*Each square is a patch the model compares, brighter where the two pictures differ more. A few stray squares light up on the bench; they are too weak to count.*
+*Each square is a patch the model compares, brighter where the two pictures differ more. A few stray squares light up on the bench; they are too weak to count. The workbench pictures are AI-generated.*
 
 **Watch.** From then on it looks only at those two places. Does the pin look more like *before*, or more like *after*?
 
 ![Five close pictures of the pin. Two from the teaching clip: before, with an empty pin, and after, with the gear on. Three from a later build: missing, cannot tell while a hand is in the way, and done](images/what-it-compares.png)
 
-*Comparing with both pictures helps with light and color. The later clips are cooler in color, the skipped one darker and the repair brighter than the teaching clip, and the answers still hold.*
+*Comparing with both pictures helps with light and color. The later clips are cooler in color, the skipped one darker and the repair brighter than the teaching clip, and the answers still hold. All the close-ups come from AI-generated clips.*
 
 **Show.** An empty pin alone is no mistake, because every build starts with one. The app speaks up only when three things hold for about a second: the pin is empty, the gear still lies in the tray, and something else on the bench has changed since the build began. Here that's the cover coming in.
 
 ![The cover comes in. Yellow boxes mark the pin as empty and the gear as unused. The see-through gear rises, crosses over and drops onto the pin, in slow motion](images/skip.gif)
 
-*Slowed down so you can follow it. The boxes are drawn for the video; the app shows only the gear.*
+*Slowed down so you can follow it. The boxes are drawn for the video; the app shows only the gear. The workbench video is AI-generated.*
 
 When a hand reaches the pin, the see-through gear steps aside. The alert ends once the app has seen the real gear in place three looks in a row.
 
@@ -85,7 +85,7 @@ For the tray, `missing` means the step hasn't happened: the gear is still there.
 
 ![The app's own picture: the cover hangs over the gearbox, the real gear lies in the tray and the see-through gear sits on the empty pin](images/step-1.jpg)
 
-*Three seconds in, you should see this. No boxes and no text: only the part that's missing.*
+*Three seconds in, you should see this. No boxes and no text: only the part that's missing. The workbench video is AI-generated.*
 
 ## Step 2: run it on the board's NPU
 
@@ -111,6 +111,8 @@ The first start takes about half a minute, while the NPU prepares the model. Aft
 Here is my run on the board, both clips back to back:
 
 ![A line chart over 10 seconds. The answer for the pin stays at missing for 7 seconds, turns to cannot tell for about a second while the hand is over it, then to done. A bar shows the see-through gear on screen from 1.6 to 7.4 seconds](images/session.png)
+
+*The answers in the chart are from the board's log. The two clips it watched are AI-generated.*
 
 | | Result |
 |---|---|
@@ -194,7 +196,7 @@ It's meant to help the person at the bench. Please don't use it to rate them.
 
 ![A line sweeps over the finished gearbox. Left of it is the last picture of the teaching clip, right of it the last picture of the repaired build](images/split.gif)
 
-*Left, the gearbox as I taught it. Right, the build after the repair. The metal looks different because the video model painted each clip anew.*
+*Left, the gearbox as I taught it. Right, the build after the repair. The metal looks different because the video model painted each clip anew: both are AI-generated.*
 
 ## Credits
 

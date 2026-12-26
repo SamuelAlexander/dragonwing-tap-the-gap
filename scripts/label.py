@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""The tiny "AI-generated" or "Rendered" label (studio brand rule "On footage", 25 Dec 2026).
+"""A tiny label on footage, such as "Slowed down".
 
-    python scripts/label.py IN.mp4 OUT.mp4 AI-generated
-    python scripts/label.py IN.png OUT.png Rendered
+    python scripts/label.py IN.mp4 OUT.mp4 "Slowed down"
+    python scripts/label.py IN.png OUT.png "Slowed down"
 
-1.5 % of the short side, white at 60 % with a soft shadow, no box, bottom left. The caption or README says it plainly too.
+1.5 % of the short side, white at 60 % with a soft shadow, no box, bottom left. It is for what a picture needs to say, such as a changed
+speed. Where the footage comes from is said in the text around it, not on the picture.
 """
 import subprocess
 import sys
