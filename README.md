@@ -53,7 +53,7 @@ When a hand reaches the pin, the see-through gear steps aside. The alert ends on
 
 ## Step 1: run it on your own computer
 
-You need Python 3 on Linux (on Ubuntu: `sudo apt install python3-venv`) or on a Mac with Apple silicon. I tested this step with Python 3.12 on a Mac and on the board's own CPU. The three clips are in `samples/`, the model is a download of 88 MB.
+You need Python 3.12, 3.13 or 3.14, on Linux (Ubuntu 24.04 has 3.12; add `sudo apt install python3-venv`) or on a Mac with Apple silicon and macOS 15 or newer. The Mac's own `python3` is too old: run `brew install python@3.12` and write `python3.12` instead of `python3` in the third line below. I tested this step with Python 3.12 on a Mac and on the board's own CPU. The three clips are in `samples/`, the model is a download of 88 MB.
 
 ```bash
 git clone https://github.com/SamuelAlexander/dragonwing-tap-the-gap.git
@@ -137,7 +137,7 @@ venv/bin/python scripts/gap_run.py --teach my-teach.mp4 --watch my-build.mp4 --o
 
 Look at `out/part.png` first: it holds the cut-out part. If it is ragged, the part probably looks too much like what it lies on.
 
-**Gotcha:** the wait is counted in frames, at 24 a second, and the app loads a whole clip into memory. Keep clips short, and convert phone video first:
+**Gotcha:** the wait is counted in frames, at 24 a second, and the app loads a whole clip into memory. Keep clips short, and convert phone video first. This needs ffmpeg (`sudo apt install ffmpeg`, or `brew install ffmpeg` on a Mac):
 
 ```bash
 ffmpeg -i in.mov -an -vf scale=1280:-2,fps=24 my-teach.mp4
