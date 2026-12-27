@@ -128,8 +128,8 @@ A look is two runs of the model plus the comparing around it. At that speed the 
 
 Record two clips with the camera fixed, the light constant, and the same view in both:
 
-1. **The teaching clip.** Hands out of the picture, fit a part, hands out again. Start and end with a second of nothing moving.
-2. **A build to watch.** Leave that part out and start on the next step.
+1. **The teaching clip.** Lay the part in view, away from its place. Hands out of the picture, fit the part, hands out again. Start and end with a second of nothing moving.
+2. **A build to watch.** Lay the part in the same spot, leave it there and start on the next step.
 
 ```bash
 venv/bin/python scripts/gap_run.py --teach my-teach.mp4 --watch my-build.mp4 --out out --backend npu
@@ -137,10 +137,11 @@ venv/bin/python scripts/gap_run.py --teach my-teach.mp4 --watch my-build.mp4 --o
 
 Look at `out/part.png` first: it holds the cut-out part. If it is ragged, the part probably looks too much like what it lies on.
 
-**Gotcha:** the wait is counted in frames, at 24 a second, and the app loads a whole clip into memory. Keep clips short, and convert phone video first. This needs ffmpeg (`sudo apt install ffmpeg`, or `brew install ffmpeg` on a Mac):
+**Gotcha:** the wait is counted in frames, at 24 a second, and the app loads a whole clip into memory. Keep clips short, and convert both to the same size first. This needs ffmpeg (`sudo apt install ffmpeg`, or `brew install ffmpeg` on a Mac):
 
 ```bash
-ffmpeg -i in.mov -an -vf scale=1280:-2,fps=24 my-teach.mp4
+ffmpeg -i teach.mov -an -vf scale=1280:-2,fps=24 my-teach.mp4
+ffmpeg -i build.mov -an -vf scale=1280:-2,fps=24 my-build.mp4
 ```
 
 ## Where the clips come from
